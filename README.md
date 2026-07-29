@@ -58,11 +58,64 @@ netflix-data-pipeline/
 │   ├── transform.py
 │   └── load.py
 │
+├── data_pipe.ipynb 
 ├── config.py
 ├── main.py
 ├── requirements.txt
 └── README.md
 ```
+
+---
+---
+
+##  Development Journey
+
+This project was developed in two phases to simulate a real-world software development workflow—from rapid prototyping to a modular, production-style ETL pipeline.
+
+### 🔹 Phase 1: Prototype in Jupyter Notebook
+
+The file **`data_pipe.ipynb`** contains the complete end-to-end implementation of the ETL pipeline in a single Jupyter Notebook.
+
+The notebook was used to:
+
+- Explore and understand the Netflix dataset
+- Read the CSV file using Pandas
+- Perform data validation
+- Handle missing values
+- Transform the dataset
+- Connect to PostgreSQL
+- Load the processed data into the database
+- Verify the ETL workflow
+
+This phase focused on experimentation, learning, and validating the overall pipeline before refactoring the code.
+
+---
+
+### 🔹 Phase 2: Production-Style Python Project
+
+After validating the workflow in the notebook, the pipeline was refactored into a modular Python project following software engineering best practices.
+
+The code was organized into separate modules based on the ETL process:
+
+| Module | Responsibility |
+|---------|----------------|
+| `extract.py` | Reads data from the CSV file |
+| `validate.py` | Performs data quality checks |
+| `transform.py` | Cleans and transforms the dataset |
+| `load.py` | Loads processed data into PostgreSQL |
+| `config.py` | Loads configuration from environment variables |
+| `main.py` | Orchestrates the complete ETL pipeline |
+
+Additional improvements made during this phase include:
+
+- ✅ Modular project structure
+- ✅ Environment variable management using `.env`
+- ✅ Logging for pipeline monitoring
+- ✅ Separation of concerns
+- ✅ Improved code readability and maintainability
+- ✅ Better error handling
+
+> **Note:** The Jupyter Notebook (`data_pipe.ipynb`) is included for learning and experimentation, while the modular Python implementation represents the recommended production-style solution.
 
 ---
 
@@ -122,7 +175,7 @@ Performs the following transformations:
 
 ---
 
-## 📊 Dataset
+##  Dataset
 
 Dataset Used:
 
@@ -133,7 +186,7 @@ https://www.kaggle.com/datasets/shivamb/netflix-shows
 
 ---
 
-## 🛠️ Installation
+##  Installation
 
 Clone the repository
 
@@ -194,7 +247,7 @@ python main.py
 
 ---
 
-## 📁 Output
+##  Output
 
 The pipeline will:
 
@@ -206,18 +259,24 @@ The pipeline will:
 
 ---
 
-## 📸 Screenshots
-
-You can add:
+## Screenshots
 
 - VS Code project structure
+  
+  <img width="335" height="526" alt="image" src="https://github.com/user-attachments/assets/1cea26af-0026-4e93-9e03-08293b4d1097" />
+
 - PostgreSQL table
+  
+  <img width="998" height="651" alt="image" src="https://github.com/user-attachments/assets/0a040bd7-7928-4d55-83d6-ae6aa2d30657" />
+
 - Pipeline log
-- Terminal output
+  
+  <img width="1129" height="587" alt="image" src="https://github.com/user-attachments/assets/8d81c44c-9a79-43fc-b45d-542fe646072d" />
+
 
 ---
 
-## 📚 What I Learned
+##  What I Learned
 
 During this project, I learned:
 
@@ -232,7 +291,7 @@ During this project, I learned:
 
 ---
 
-## 🚀 Future Improvements
+##  Future Improvements
 
 - Add unit tests
 - Dockerize the application
@@ -244,7 +303,7 @@ During this project, I learned:
 
 ---
 
-## 👩‍💻 Author
+##  Author
 
 **Alisha Kumari**
 
