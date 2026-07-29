@@ -1,0 +1,26 @@
+2026-07-29 17:42:16,865 - src.extract - INFO - starting data extraction from data
+etflix_titles.csv
+2026-07-29 17:42:16,867 - __main__ - ERROR - Pipeline failed: catching classes that do not inherit from BaseException is not allowed
+2026-07-29 17:44:59,398 - src.extract - INFO - starting data extraction from data
+etflix_titles.csv
+2026-07-29 17:44:59,401 - __main__ - ERROR - Pipeline failed: catching classes that do not inherit from BaseException is not allowed
+2026-07-29 17:45:22,075 - src.extract - INFO - starting data extraction from data
+etflix_titles.csv
+2026-07-29 17:45:22,077 - __main__ - ERROR - Pipeline failed: catching classes that do not inherit from BaseException is not allowed
+2026-07-29 17:48:13,288 - src.extract - INFO - starting data extraction from D:/work/coding/DataPipeline/data/netflix_titles.csv
+2026-07-29 17:48:13,403 - src.extract - INFO - Data extracted successfully from D:/work/coding/DataPipeline/data/netflix_titles.csv
+2026-07-29 17:48:13,403 - src.validate - INFO - Validation start
+2026-07-29 17:48:13,414 - src.validate - WARNING - Null values found : 
+ director      2634
+cast           825
+country        831
+date_added      10
+rating           4
+duration         3
+dtype: int64
+2026-07-29 17:48:13,548 - src.validate - INFO - Total duplicates rows : 0
+2026-07-29 17:48:13,548 - src.transform - INFO - Transforming data
+2026-07-29 17:48:13,590 - src.transform - INFO - Transformatuon complete
+2026-07-29 17:48:13,590 - src.load - INFO - Loading data into PostgreSQL table: netflix_data...
+2026-07-29 17:48:14,806 - src.load - INFO - Success! Data saved to the 'netflix_data' table.
+2026-07-29 17:48:14,806 - __main__ - INFO - Data Pipeline completed successfully!
