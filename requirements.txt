@@ -1,0 +1,8 @@
+kaggle
+pandas
+numpy
+seaborn
+matplotlib
+sqlalchemy 
+psycopg2-binary
+dotenv
